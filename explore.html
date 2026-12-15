@@ -2,191 +2,9 @@
 <html>
 <head>
   <title>Explore Opportunities - YouthServe</title>
-
-  <style>
-    /* Style for the whole page */
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f6faf7;
-      margin: 0;
-    }
-
-    /* ----- TOP MENU ----- */
-    .menu {
-      background-color: white;
-      padding: 20px;
-      text-align: center;
-      border-bottom: 1px solid lightgray;
-    }
-
-    .menu a {
-      color: gray;
-      margin: 0 15px;
-      text-decoration: none;
-    }
-
-    /* the current page is green */
-    .menu a.active {
-      color: green;
-    }
-
-    /* ----- SEARCH AREA (light green box) ----- */
-    .search-area {
-      background-color: #eaf3ec;
-      padding: 40px;
-    }
-
-    .search-area h1 {
-      font-size: 45px;
-      color: #1e3329;
-      margin: 5px 0;
-    }
-
-    .search-area p {
-      color: gray;
-      font-size: 18px;
-    }
-
-    .search-box {
-      background-color: white;
-      padding: 10px;
-      border-radius: 15px;
-      width: 70%;
-    }
-
-    .search-box input {
-      width: 75%;
-      padding: 15px;
-      border: none;
-      font-size: 16px;
-    }
-
-    .search-box button {
-      background-color: green;
-      color: white;
-      border: none;
-      padding: 15px 30px;
-      border-radius: 10px;
-      font-size: 16px;
-    }
-
-    /* ----- FILTER ROW ----- */
-    .filter-row {
-      padding: 30px 40px 10px 40px;
-    }
-
-    .filter-row button {
-      background-color: white;
-      border: 1px solid lightgray;
-      border-radius: 10px;
-      padding: 12px 20px;
-      margin-right: 10px;
-    }
-
-    /* ----- CARDS ----- */
-    /* grid = a table-like layout. 1fr 1fr 1fr means 3 equal columns */
-    .cards {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 20px;
-      padding: 20px 40px 50px 40px;
-    }
-
-    .card {
-      background-color: white;
-      border: 1px solid lightgray;
-      border-radius: 20px;
-      padding: 25px;
-    }
-
-    /* the square with the letters */
-    .letters {
-      display: inline-block;
-      width: 50px;
-      line-height: 50px;
-      text-align: center;
-      font-weight: bold;
-      border-radius: 12px;
-    }
-
-    /* a different color for each square */
-    .green  { background-color: #dcebe1; }
-    .yellow { background-color: #fdeec6; }
-    .pink   { background-color: #f6e0d9; }
-    .purple { background-color: #e6e3f7; }
-    .blue   { background-color: #d9edf2; }
-    .beige  { background-color: #ece8d8; }
-
-    .tag {
-      background-color: #e1f0e6;
-      color: green;
-      padding: 5px 12px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
-
-    .card h3 {
-      color: #1e3329;
-    }
-
-    .card p {
-      color: gray;
-    }
-
-    .card a {
-      display: block;
-      border: 1px solid lightgray;
-      border-radius: 10px;
-      padding: 12px;
-      text-align: center;
-      color: green;
-      text-decoration: none;
-    }
-
-    /* ----- FOOTER ----- */
-    .footer {
-      background-color: white;
-      border-top: 1px solid lightgray;
-      padding: 40px;
-    }
-
-    .footer-columns {
-      display: flex;
-      justify-content: space-between;
-    }
-
-    .footer-columns div {
-      width: 25%;
-    }
-
-    .footer-columns p {
-      color: gray;
-    }
-
-    .copyright {
-      border-top: 1px solid lightgray;
-      margin-top: 30px;
-      padding-top: 20px;
-      color: gray; 
-      font-size: 14px;
-    } 
-    @media(max-width:600px){
-        .cards{
-            grid-template-columns:repeat(1,1fr);
-        }
-    }
-    @media(min-width:601px){
-      .cards{
-        grid-template-columns:repeat(2,1fr) ;
-      }
-   }
-   @media(min-width:1024px){
-    .cards{
-      grid-template-columns: repeat(3,1fr);
-    }
-   }
-  </style>
+   <link rel="stylesheet" href="explore.css">
 </head>
+
 
 <body>
 
@@ -212,8 +30,8 @@
     </div>
   </div>
     <!-- FILTER ROW -->
-    <div>
-    <button>Filters</button>
+    <div class="filter-row">
+    <button >Filters</button>
 
     <p>6  opportunities found</p>
 
@@ -229,7 +47,7 @@
 
     <div class="card">
       <div class="letters green">GC</div>
-      <p><span class="tag">Environment</span></p>
+      <p class="tag">Environment</p>
       <h3>Community Beach Cleanup</h3>
       <p>Green Cambodia</p>
       <p>Join a team of young changemakers restoring Kep's coastline and raising awareness about...</p>
@@ -240,7 +58,7 @@
 
     <div class="card">
       <div class="letters yellow">EA</div>
-      <p><span class="tag">Education</span></p>
+      <p class="tag">Education</p>
       <h3>English Teaching Volunteer</h3>
       <p>Education for All</p>
       <p>Support engaging after-school English lessons for students aged 10-14 alongside local educators.</p>
@@ -251,7 +69,7 @@
 
     <div class="card">
       <div class="letters pink">PR</div>
-      <p><span class="tag">Animal Welfare</span></p>
+      <p class="tag"> Animal Welfare</p>
       <h3>Animal Shelter Assistant</h3>
       <p>Paw Rescue</p>
       <p>Help care for rescued animals and create adoption content for a community-led shelter.</p>
@@ -262,7 +80,7 @@
 
     <div class="card">
       <div class="letters purple">YC</div>
-      <p><span class="tag">Events &amp; Culture</span></p>
+      <p class="tag">Events &amp; Culture</p>
       <h3>Youth Event Volunteer</h3>
       <p>Youth Connect</p>
       <p>Help deliver a national youth leadership forum through guest support and event coordination.</p>
@@ -284,7 +102,7 @@
 
     <div class="card">
       <div class="letters beige">VV</div>
-      <p><span class="tag">Community Development</span></p>
+      <p>Community Development</p>
       <h3>Social Media Storyteller</h3>
       <p>Village Voice</p>
       <p>Turn community stories into thoughtful digital content that inspires people to take action.</p>
